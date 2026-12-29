@@ -4,6 +4,12 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
+> A curated list of resources for Elixir, Phoenix Framework, Erlang BEAM ecosystem, fault-tolerant concurrency, OTP abstractions, and real-time systems.
+
+Elixir is a dynamic, functional language designed for building scalable, fault-tolerant applications on top of the Erlang VM (BEAM). Renowned for its lightweight actor model (processes), metaprogramming capabilities, and real-time primitives, Elixir powers high-throughput systems, distributed node clusters, and responsive web applications. This list is intended for backend engineers, functional programmers, Elixir developers, and distributed systems architects.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [Web Development & Real-Time Frameworks](#web-development-real-time-frameworks)
@@ -15,12 +21,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of resources for Elixir, Phoenix Framework, Erlang BEAM ecosystem, fault-tolerant concurrency, OTP abstractions, and real-time systems.
-
-Elixir is a dynamic, functional language designed for building scalable, fault-tolerant applications on top of the Erlang VM (BEAM). Renowned for its lightweight actor model (processes), metaprogramming capabilities, and real-time primitives, Elixir powers high-throughput systems, distributed node clusters, and responsive web applications. This list is intended for backend engineers, functional programmers, Elixir developers, and distributed systems architects.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## Web Development & Real-Time Frameworks
 
